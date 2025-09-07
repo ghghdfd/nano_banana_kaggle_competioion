@@ -1,0 +1,5 @@
+{
+  "name": "StoryWeaver",
+  "description": "An AI-powered tool to create consistent, multi-panel comics using Gemini. Define a character, write your story, and watch as StoryWeaver generates a complete comic strip with consistent characters, editable scenes, and product integration capabilities.",
+  "requestFramePermissions": []
+}
